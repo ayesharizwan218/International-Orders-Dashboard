@@ -1,4 +1,4 @@
-# My Shop Dashboard
+# International Orders Dashboard
 
 A Streamlit dashboard for exploring synthetic shop sales by category and country. The sample raw data deliberately includes inconsistent formatting and invalid rows so the cleaning pipeline can demonstrate validation and reporting.
 
