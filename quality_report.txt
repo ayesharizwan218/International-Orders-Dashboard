@@ -1,0 +1,86 @@
+Raw orders: 1816
+Exact duplicate rows removed: 16
+Rejected orders: 78
+Clean orders: 1722
+Clean customers: 180
+Countries represented: 8
+
+order_id                             reason
+  O00097             qty is missing/invalid
+  O00131                     qty is below 1
+  O00149           price is missing/invalid
+  O00157                date does not exist
+  O00173                     qty is below 1
+  O00194             qty is missing/invalid
+  O00211 price is outside the allowed range
+  O00223                date does not exist
+  O00262                     qty is below 1
+  O00291             qty is missing/invalid
+  O00298           price is missing/invalid
+  O00314                date does not exist
+  O00346                     qty is below 1
+  O00388             qty is missing/invalid
+  O00393                     qty is below 1
+  O00422 price is outside the allowed range
+  O00446                date does not exist
+  O00447           price is missing/invalid
+  O00471                date does not exist
+  O00485             qty is missing/invalid
+  O00519                     qty is below 1
+  O00524                     qty is below 1
+  O00582             qty is missing/invalid
+  O00596           price is missing/invalid
+  O00628                date does not exist
+  O00633 price is outside the allowed range
+  O00655                     qty is below 1
+  O00669                date does not exist
+  O00679             qty is missing/invalid
+  O00692                     qty is below 1
+  O00745           price is missing/invalid
+  O00776             qty is missing/invalid
+  O00785                date does not exist
+  O00786                     qty is below 1
+  O00844 price is outside the allowed range
+  O00865                     qty is below 1
+  O00873             qty is missing/invalid
+  O00892                date does not exist
+  O00894           price is missing/invalid
+  O00917                     qty is below 1
+  O00970             qty is missing/invalid
+  O01038                     qty is below 1
+  O01043           price is missing/invalid
+  O01048                     qty is below 1
+  O01055 price is outside the allowed range
+  O01067             qty is missing/invalid
+  O01099                date does not exist
+  O01115                date does not exist
+  O01164             qty is missing/invalid
+  O01179                     qty is below 1
+  O01192           price is missing/invalid
+  O01211                     qty is below 1
+  O01256                date does not exist
+  O01261             qty is missing/invalid
+  O01266 price is outside the allowed range
+  O01310                     qty is below 1
+  O01341           price is missing/invalid
+  O01358             qty is missing/invalid
+  O01384                     qty is below 1
+  O01413                date does not exist
+  O01441                     qty is below 1
+  O01455             qty is missing/invalid
+  O01477 price is outside the allowed range
+  O01490           price is missing/invalid
+  O01552             qty is missing/invalid
+  O01557                     qty is below 1
+  O01561                date does not exist
+  O01570                date does not exist
+  O01572                     qty is below 1
+  O01639           price is missing/invalid
+  O01649             qty is missing/invalid
+  O01688 price is outside the allowed range
+  O01703                     qty is below 1
+  O01727                date does not exist
+  O01730                     qty is below 1
+  O01746             qty is missing/invalid
+  O01784                date does not exist
+  O01788           price is missing/invalid

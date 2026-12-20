@@ -1,0 +1,79 @@
+order_id,customer_id,category,qty,price,rating,delivery_days,order_date,reason
+O00097,C1042,Books,,472.88,3.0,2.0,2025-06-06,qty is missing/invalid
+O00131,C1030,Sports,0.0,750.37,2.0,7.0,2025-08-07,qty is below 1
+O00149,C1128,Clothing,1.0,,5.0,4.0,2025-11-13,price is missing/invalid
+O00157,C1146,Books,4.0,580.44,5.0,7.0,,date does not exist
+O00173,C1169,Electronics,-1.0,108.76,1.0,5.0,2025-11-08,qty is below 1
+O00194,C1029,Books,,87.92,2.0,3.0,2025-06-04,qty is missing/invalid
+O00211,C1102,Electronics,3.0,150001.0,2.0,8.0,2025-06-24,price is outside the allowed range
+O00223,C1008,Books,4.0,101.17,2.0,9.0,,date does not exist
+O00262,C1111,Clothing,0.0,664.54,3.0,1.0,2025-03-08,qty is below 1
+O00291,C1086,Sports,,597.0,1.0,9.0,2025-05-09,qty is missing/invalid
+O00298,C1021,Home & Kitchen,4.0,,4.0,9.0,2025-09-22,price is missing/invalid
+O00314,C1049,Clothing,5.0,254.84,3.0,1.0,,date does not exist
+O00346,C1136,Clothing,-1.0,301.11,5.0,1.0,2025-10-15,qty is below 1
+O00388,C1115,Clothing,,159.58,2.0,6.0,2025-05-18,qty is missing/invalid
+O00393,C1169,Sports,0.0,632.27,5.0,1.0,2025-01-17,qty is below 1
+O00422,C1142,Books,2.0,150001.0,2.0,3.0,2025-04-29,price is outside the allowed range
+O00446,C1114,Home & Kitchen,2.0,20.66,1.0,6.0,,date does not exist
+O00447,C1034,Clothing,3.0,,2.0,9.0,2025-12-25,price is missing/invalid
+O00471,C1075,Books,2.0,528.6,4.0,3.0,,date does not exist
+O00485,C1047,Clothing,,643.81,5.0,4.0,2025-07-26,qty is missing/invalid
+O00519,C1013,Electronics,-1.0,541.23,3.0,8.0,2025-11-19,qty is below 1
+O00524,C1148,Sports,0.0,810.12,5.0,9.0,2025-09-01,qty is below 1
+O00582,C1115,Electronics,,902.94,5.0,7.0,2025-01-05,qty is missing/invalid
+O00596,C1036,Clothing,5.0,,4.0,5.0,2025-10-24,price is missing/invalid
+O00628,C1163,Home & Kitchen,3.0,614.98,1.0,2.0,,date does not exist
+O00633,C1047,Home & Kitchen,1.0,150001.0,2.0,1.0,2025-11-02,price is outside the allowed range
+O00655,C1073,Electronics,0.0,77.09,1.0,2.0,2025-09-06,qty is below 1
+O00669,C1177,Sports,2.0,664.76,3.0,4.0,,date does not exist
+O00679,C1033,Electronics,,683.92,5.0,2.0,2025-04-09,qty is missing/invalid
+O00692,C1153,Sports,-1.0,235.19,1.0,4.0,2025-08-01,qty is below 1
+O00745,C1003,Clothing,1.0,,2.0,9.0,2025-06-05,price is missing/invalid
+O00776,C1129,Home & Kitchen,,312.7,5.0,2.0,2025-03-16,qty is missing/invalid
+O00785,C1118,Electronics,4.0,342.94,2.0,1.0,,date does not exist
+O00786,C1166,Sports,0.0,402.91,4.0,3.0,2025-01-05,qty is below 1
+O00844,C1075,Clothing,5.0,150001.0,2.0,6.0,2025-05-15,price is outside the allowed range
+O00865,C1003,Electronics,-1.0,164.42,3.0,3.0,2025-12-01,qty is below 1
+O00873,C1064,Clothing,,199.25,1.0,8.0,2025-01-31,qty is missing/invalid
+O00892,C1130,Clothing,4.0,800.79,2.0,6.0,,date does not exist
+O00894,C1055,Sports,2.0,,5.0,6.0,2025-11-16,price is missing/invalid
+O00917,C1058,Electronics,0.0,749.19,2.0,7.0,2025-09-27,qty is below 1
+O00970,C1158,Home & Kitchen,,409.98,5.0,8.0,2025-06-04,qty is missing/invalid
+O01038,C1074,Electronics,-1.0,532.65,1.0,5.0,2025-01-09,qty is below 1
+O01043,C1096,Home & Kitchen,1.0,,1.0,8.0,2025-10-11,price is missing/invalid
+O01048,C1031,Clothing,0.0,870.86,4.0,8.0,2025-05-21,qty is below 1
+O01055,C1083,Home & Kitchen,5.0,150001.0,3.0,7.0,2025-08-04,price is outside the allowed range
+O01067,C1123,Sports,,415.92,4.0,7.0,2025-06-30,qty is missing/invalid
+O01099,C1104,Electronics,4.0,783.56,1.0,9.0,,date does not exist
+O01115,C1142,Sports,1.0,262.56,1.0,1.0,,date does not exist
+O01164,C1072,Books,,702.73,1.0,8.0,2025-08-03,qty is missing/invalid
+O01179,C1055,Home & Kitchen,0.0,717.58,3.0,8.0,2025-07-03,qty is below 1
+O01192,C1018,Home & Kitchen,5.0,,1.0,9.0,2025-05-12,price is missing/invalid
+O01211,C1053,Electronics,-1.0,537.27,1.0,4.0,2025-01-03,qty is below 1
+O01256,C1115,Clothing,3.0,310.5,1.0,2.0,,date does not exist
+O01261,C1156,Clothing,,262.38,3.0,7.0,2025-09-23,qty is missing/invalid
+O01266,C1006,Home & Kitchen,1.0,150001.0,2.0,2.0,2025-06-15,price is outside the allowed range
+O01310,C1128,Electronics,0.0,63.76,4.0,7.0,2025-10-11,qty is below 1
+O01341,C1091,Sports,1.0,,1.0,7.0,2025-05-24,price is missing/invalid
+O01358,C1145,Sports,,454.99,,2.0,2025-01-11,qty is missing/invalid
+O01384,C1033,Books,-1.0,848.83,5.0,8.0,2025-05-31,qty is below 1
+O01413,C1038,Electronics,2.0,933.78,5.0,5.0,,date does not exist
+O01441,C1151,Sports,0.0,332.54,5.0,7.0,2025-11-10,qty is below 1
+O01455,C1062,Sports,,32.96,2.0,7.0,2025-11-28,qty is missing/invalid
+O01477,C1175,Sports,1.0,150001.0,1.0,4.0,2025-08-17,price is outside the allowed range
+O01490,C1129,Electronics,4.0,,1.0,1.0,2025-04-05,price is missing/invalid
+O01552,C1169,Books,,818.78,4.0,4.0,2025-07-18,qty is missing/invalid
+O01557,C1071,Clothing,-1.0,148.23,3.0,3.0,2025-02-26,qty is below 1
+O01561,C1091,Home & Kitchen,2.0,192.31,2.0,3.0,,date does not exist
+O01570,C1164,Books,2.0,524.8,5.0,3.0,,date does not exist
+O01572,C1175,Sports,0.0,401.17,2.0,8.0,2025-03-15,qty is below 1
+O01639,C1164,Sports,4.0,,5.0,2.0,2025-08-24,price is missing/invalid
+O01649,C1138,Home & Kitchen,,602.61,3.0,3.0,2025-01-20,qty is missing/invalid
+O01688,C1180,Books,1.0,150001.0,2.0,4.0,2025-02-09,price is outside the allowed range
+O01703,C1092,Books,0.0,936.62,4.0,2.0,2025-03-04,qty is below 1
+O01727,C1138,Clothing,1.0,528.79,1.0,3.0,,date does not exist
+O01730,C1013,Clothing,-1.0,569.13,2.0,8.0,2025-04-17,qty is below 1
+O01746,C1044,Clothing,,809.1,5.0,3.0,2025-10-09,qty is missing/invalid
+O01784,C1032,Electronics,3.0,893.15,4.0,2.0,,date does not exist
+O01788,C1159,Clothing,5.0,,5.0,9.0,2025-06-16,price is missing/invalid

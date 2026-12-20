@@ -1,0 +1,181 @@
+customer_id,customer_name,email,city,country
+C1001,Alex Reed,alex.reed1@example.com,Austin,United States
+C1002,Riley Miller,riley.miller2@example.com,Delhi,India
+C1003,Cameron Patel,cameron.patel3@example.com,Montreal,Canada
+C1004,Riley Patel,riley.patel4@example.com,Bengaluru,India
+C1005,Riley Patel,riley.patel5@example.com,Delhi,India
+C1006,Jordan Taylor,jordan.taylor6@example.com,Perth,Australia
+C1007,Morgan Parker,morgan.parker7@example.com,Sydney,Australia
+C1008,Jordan Khan,jordan.khan8@example.com,TOKYO,Japan
+C1009,Avery Singh,avery.singh9@example.com,Delhi,India
+C1010,Morgan Wilson,morgan.wilson10@example.com,Karachi,Pakistan
+C1011,Jamie Reed,jamie.reed11@example.com,Sydney,Australia
+C1012,Morgan Wilson,morgan.wilson12@example.com,Austin,United States
+C1013,Avery Khan,avery.khan13@example.com,Osaka,Japan
+C1014,Sam Garcia,sam.garcia14@example.com,Karachi,Pakistan
+C1015,Alex Patel,alex.patel15@example.com,Austin,United States
+C1016,Drew Patel,drew.patel16@example.com,TORONTO,Canada
+C1017,Taylor Parker,taylor.parker17@example.com,Toronto,Canada
+C1018,Alex Patel,alex.patel18@example.com,Seattle,United States
+C1019,Casey Wilson,,New York,United States
+C1020,Drew Wilson,drew.wilson20@example.com,Bengaluru,India
+C1021,Robin Garcia,robin.garcia21@example.com,Montreal,Canada
+C1022,Taylor Parker,taylor.parker22@example.com,Osaka,Japan
+C1023,Jordan Reed,jordan.reed23@example.com,Unknown,Japan
+C1024,Drew Miller,drew.miller24@example.com,AUSTIN,United States
+C1025,Taylor Reed,taylor.reed25@example.com,Sydney,Australia
+C1026,Avery Ali,avery.ali26@example.com,Berlin,Germany
+C1027,Casey Singh,casey.singh27@example.com,Munich,Germany
+C1028,Sam Taylor,sam.taylor28@example.com,Tokyo,Japan
+C1029,Taylor Singh,taylor.singh29@example.com,Vancouver,Canada
+C1030,Morgan Brown,morgan.brown30@example.com,Mumbai,India
+C1031,Cameron Wilson,cameron.wilson31@example.com,New York,United States
+C1032,Morgan Brown,morgan.brown32@example.com,SEATTLE,United States
+C1033,Alex Miller,alex.miller33@example.com,Austin,United States
+C1034,Jordan Reed,jordan.reed34@example.com,Melbourne,Australia
+C1035,Alex Wilson,alex.wilson35@example.com,New York,United States
+C1036,Drew Reed,drew.reed36@example.com,Sydney,Australia
+C1037,Taylor Parker,taylor.parker37@example.com,Delhi,India
+C1038,Drew Reed,,Vancouver,Canada
+C1039,Casey Reed,casey.reed39@example.com,Munich,Germany
+C1040,Robin Reed,robin.reed40@example.com,MUNICH,Germany
+C1041,Robin Parker,robin.parker41@example.com,Seattle,United States
+C1042,Riley Singh,riley.singh42@example.com,London,United Kingdom
+C1043,Drew Reed,drew.reed43@example.com,Osaka,Japan
+C1044,Casey Garcia,casey.garcia44@example.com,Bristol,United Kingdom
+C1045,Cameron Wilson,cameron.wilson45@example.com,Delhi,India
+C1046,Casey Taylor,casey.taylor46@example.com,Unknown,Pakistan
+C1047,Cameron Parker,cameron.parker47@example.com,New York,United States
+C1048,Drew Khan,drew.khan48@example.com,SEATTLE,United States
+C1049,Cameron Khan,cameron.khan49@example.com,Perth,Australia
+C1050,Drew Brown,drew.brown50@example.com,New York,United States
+C1051,Jordan Khan,jordan.khan51@example.com,Bengaluru,India
+C1052,Robin Taylor,robin.taylor52@example.com,Bristol,United Kingdom
+C1053,Taylor Taylor,taylor.taylor53@example.com,Austin,United States
+C1054,Alex Singh,alex.singh54@example.com,London,United Kingdom
+C1055,Casey Patel,casey.patel55@example.com,Perth,Australia
+C1056,Robin Garcia,robin.garcia56@example.com,LONDON,United Kingdom
+C1057,Morgan Brown,,Mumbai,India
+C1058,Robin Wilson,robin.wilson58@example.com,Tokyo,Japan
+C1059,Robin Wilson,robin.wilson59@example.com,Toronto,Canada
+C1060,Jamie Khan,jamie.khan60@example.com,Lahore,Pakistan
+C1061,Sam Parker,sam.parker61@example.com,Delhi,India
+C1062,Casey Wilson,casey.wilson62@example.com,Tokyo,Japan
+C1063,Drew Ali,drew.ali63@example.com,Islamabad,Pakistan
+C1064,Jamie Singh,jamie.singh64@example.com,MANCHESTER,United Kingdom
+C1065,Jordan Brown,jordan.brown65@example.com,Mumbai,India
+C1066,Sam Miller,sam.miller66@example.com,Manchester,United Kingdom
+C1067,Avery Reed,avery.reed67@example.com,Bristol,United Kingdom
+C1068,Sam Taylor,sam.taylor68@example.com,Berlin,Germany
+C1069,Avery Garcia,avery.garcia69@example.com,Unknown,United Kingdom
+C1070,Taylor Singh,taylor.singh70@example.com,London,United Kingdom
+C1071,Casey Ali,casey.ali71@example.com,Tokyo,Japan
+C1072,Jamie Parker,jamie.parker72@example.com,DELHI,India
+C1073,Sam Ali,sam.ali73@example.com,Montreal,Canada
+C1074,Riley Singh,riley.singh74@example.com,Seattle,United States
+C1075,Casey Taylor,casey.taylor75@example.com,New York,United States
+C1076,Cameron Chen,,Tokyo,Japan
+C1077,Sam Ali,sam.ali77@example.com,Karachi,Pakistan
+C1078,Riley Chen,riley.chen78@example.com,Melbourne,Australia
+C1079,Drew Parker,drew.parker79@example.com,Tokyo,Japan
+C1080,Riley Chen,riley.chen80@example.com,NEW YORK,United States
+C1081,Morgan Khan,morgan.khan81@example.com,Manchester,United Kingdom
+C1082,Robin Khan,robin.khan82@example.com,Austin,United States
+C1083,Sam Garcia,sam.garcia83@example.com,Kyoto,Japan
+C1084,Alex Patel,alex.patel84@example.com,Kyoto,Japan
+C1085,Riley Singh,riley.singh85@example.com,Kyoto,Japan
+C1086,Drew Ali,drew.ali86@example.com,Perth,Australia
+C1087,Robin Taylor,robin.taylor87@example.com,Munich,Germany
+C1088,Sam Ali,sam.ali88@example.com,AUSTIN,United States
+C1089,Morgan Garcia,morgan.garcia89@example.com,Mumbai,India
+C1090,Morgan Chen,morgan.chen90@example.com,Austin,United States
+C1091,Robin Parker,robin.parker91@example.com,Seattle,United States
+C1092,Robin Brown,robin.brown92@example.com,Unknown,Australia
+C1093,Avery Miller,avery.miller93@example.com,Seattle,United States
+C1094,Robin Ali,robin.ali94@example.com,Lahore,Pakistan
+C1095,Alex Parker,,Osaka,Japan
+C1096,Cameron Patel,cameron.patel96@example.com,MELBOURNE,Australia
+C1097,Avery Miller,avery.miller97@example.com,Bengaluru,India
+C1098,Alex Patel,alex.patel98@example.com,Berlin,Germany
+C1099,Robin Reed,robin.reed99@example.com,Melbourne,Australia
+C1100,Casey Chen,casey.chen100@example.com,Seattle,United States
+C1101,Morgan Reed,morgan.reed101@example.com,Bengaluru,India
+C1102,Jordan Patel,jordan.patel102@example.com,Manchester,United Kingdom
+C1103,Alex Singh,alex.singh103@example.com,New York,United States
+C1104,Jordan Khan,jordan.khan104@example.com,TORONTO,Canada
+C1105,Avery Ali,avery.ali105@example.com,Sydney,Australia
+C1106,Drew Khan,drew.khan106@example.com,Mumbai,India
+C1107,Jordan Taylor,jordan.taylor107@example.com,Montreal,Canada
+C1108,Casey Taylor,casey.taylor108@example.com,Toronto,Canada
+C1109,Avery Wilson,avery.wilson109@example.com,London,United Kingdom
+C1110,Jordan Wilson,jordan.wilson110@example.com,Tokyo,Japan
+C1111,Riley Garcia,riley.garcia111@example.com,Karachi,Pakistan
+C1112,Jordan Parker,jordan.parker112@example.com,NEW YORK,United States
+C1113,Robin Khan,robin.khan113@example.com,New York,United States
+C1114,Morgan Reed,,Tokyo,Japan
+C1115,Avery Brown,avery.brown115@example.com,Unknown,United Kingdom
+C1116,Riley Parker,riley.parker116@example.com,Berlin,Germany
+C1117,Cameron Taylor,cameron.taylor117@example.com,Kyoto,Japan
+C1118,Cameron Brown,cameron.brown118@example.com,Montreal,Canada
+C1119,Robin Singh,robin.singh119@example.com,Bengaluru,India
+C1120,Morgan Patel,morgan.patel120@example.com,MUNICH,Germany
+C1121,Cameron Wilson,cameron.wilson121@example.com,Delhi,India
+C1122,Jordan Ali,jordan.ali122@example.com,Tokyo,Japan
+C1123,Drew Singh,drew.singh123@example.com,Mumbai,India
+C1124,Alex Brown,alex.brown124@example.com,Perth,Australia
+C1125,Riley Patel,riley.patel125@example.com,Toronto,Canada
+C1126,Morgan Garcia,morgan.garcia126@example.com,Seattle,United States
+C1127,Jamie Singh,jamie.singh127@example.com,Berlin,Germany
+C1128,Jamie Parker,jamie.parker128@example.com,TOKYO,Japan
+C1129,Casey Ali,casey.ali129@example.com,Toronto,Canada
+C1130,Avery Ali,avery.ali130@example.com,Osaka,Japan
+C1131,Casey Patel,casey.patel131@example.com,Vancouver,Canada
+C1132,Robin Taylor,robin.taylor132@example.com,Islamabad,Pakistan
+C1133,Sam Chen,,London,United Kingdom
+C1134,Taylor Chen,taylor.chen134@example.com,Delhi,India
+C1135,Jamie Parker,jamie.parker135@example.com,Manchester,United Kingdom
+C1136,Avery Parker,avery.parker136@example.com,KARACHI,Pakistan
+C1137,Alex Miller,alex.miller137@example.com,Seattle,United States
+C1138,Taylor Miller,taylor.miller138@example.com,Unknown,Canada
+C1139,Robin Ali,robin.ali139@example.com,Perth,Australia
+C1140,Sam Taylor,sam.taylor140@example.com,Islamabad,Pakistan
+C1141,Riley Singh,riley.singh141@example.com,New York,United States
+C1142,Robin Garcia,robin.garcia142@example.com,Perth,Australia
+C1143,Alex Taylor,alex.taylor143@example.com,Delhi,India
+C1144,Avery Garcia,avery.garcia144@example.com,ISLAMABAD,Pakistan
+C1145,Riley Miller,riley.miller145@example.com,Hamburg,Germany
+C1146,Jamie Khan,jamie.khan146@example.com,Mumbai,India
+C1147,Jamie Parker,jamie.parker147@example.com,Perth,Australia
+C1148,Alex Garcia,alex.garcia148@example.com,Lahore,Pakistan
+C1149,Jamie Chen,jamie.chen149@example.com,Tokyo,Japan
+C1150,Alex Chen,alex.chen150@example.com,Karachi,Pakistan
+C1151,Sam Reed,sam.reed151@example.com,Mumbai,India
+C1152,Casey Brown,,MONTREAL,Canada
+C1153,Jordan Reed,jordan.reed153@example.com,Toronto,Canada
+C1154,Alex Miller,alex.miller154@example.com,Islamabad,Pakistan
+C1155,Morgan Singh,morgan.singh155@example.com,Mumbai,India
+C1156,Jordan Garcia,jordan.garcia156@example.com,Berlin,Germany
+C1157,Cameron Parker,cameron.parker157@example.com,Mumbai,India
+C1158,Riley Chen,riley.chen158@example.com,Perth,Australia
+C1159,Riley Parker,riley.parker159@example.com,Berlin,Germany
+C1160,Alex Khan,alex.khan160@example.com,OSAKA,Japan
+C1161,Casey Parker,casey.parker161@example.com,Unknown,Australia
+C1162,Riley Khan,riley.khan162@example.com,Manchester,United Kingdom
+C1163,Sam Khan,sam.khan163@example.com,London,United Kingdom
+C1164,Alex Taylor,alex.taylor164@example.com,Osaka,Japan
+C1165,Drew Khan,drew.khan165@example.com,Hamburg,Germany
+C1166,Jamie Chen,jamie.chen166@example.com,Montreal,Canada
+C1167,Alex Miller,alex.miller167@example.com,Sydney,Australia
+C1168,Avery Ali,avery.ali168@example.com,TORONTO,Canada
+C1169,Cameron Chen,cameron.chen169@example.com,Sydney,Australia
+C1170,Robin Taylor,robin.taylor170@example.com,Montreal,Canada
+C1171,Avery Brown,,Melbourne,Australia
+C1172,Drew Parker,drew.parker172@example.com,Vancouver,Canada
+C1173,Casey Chen,casey.chen173@example.com,Hamburg,Germany
+C1174,Jamie Brown,jamie.brown174@example.com,Bristol,United Kingdom
+C1175,Riley Taylor,riley.taylor175@example.com,Montreal,Canada
+C1176,Taylor Wilson,taylor.wilson176@example.com,MUMBAI,India
+C1177,Cameron Brown,cameron.brown177@example.com,Melbourne,Australia
+C1178,Alex Brown,alex.brown178@example.com,London,United Kingdom
+C1179,Sam Ali,sam.ali179@example.com,Austin,United States
+C1180,Robin Ali,robin.ali180@example.com,Islamabad,Pakistan
