@@ -7,7 +7,7 @@ A Streamlit dashboard for exploring synthetic shop sales by category and country
 ```powershell
 python -m pip install -r requirements.txt
 python pipeline.py
-python -m streamlit run app.py
+python -m streamlit run streamlit.py
 ```
 
 Open the local URL printed by Streamlit, usually `http://localhost:8501`.
@@ -35,7 +35,7 @@ GitHub Pages only hosts static sites; this Python/Streamlit dashboard should be 
    git push -u origin main
    ```
 
-4. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub, create a new app, select the repository and `main` branch, and set the app file to `app.py`.
+4. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub, create a new app, select the repository and `main` branch, and set the app file to `streamlit.py`.
 5. Deploy. Streamlit Community Cloud will install dependencies from `requirements.txt`; share the generated app URL to make the dashboard available worldwide.
 
 The included GitHub Actions workflow compiles the Python files, runs the data pipeline, and smoke-tests the Streamlit app on pushes and pull requests. The synthetic CSV data and generated clean dashboard CSVs are included in the repository; the SQLite database is ignored and recreated by the pipeline.
